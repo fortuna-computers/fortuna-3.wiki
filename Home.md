@@ -8,6 +8,7 @@ Topics:
 * [Building it](Building): how to build and upload the debugger and the firmware
 * [Programming guide](Programming-Guide)
 * [I/O reference](IO-Reference)
+* [Monitor protocol](Monitor-protocol)
 * [Debugger]()
 
 ![Fortuna-3](https://raw.githubusercontent.com/andrenho/fortuna-3/master/fortuna-3.jpg)
