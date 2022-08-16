@@ -10,4 +10,4 @@ Topics:
 * [I/O reference](IO_Reference)
 * [Debugger]()
 
-![Fortuna-3](fortuna-3.jpg)
+![Fortuna-3](https://raw.githubusercontent.com/andrenho/fortuna-3/master/fortuna-3.jpg)
