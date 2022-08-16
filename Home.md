@@ -4,4 +4,8 @@ Welcome to the fortuna-3 wiki!
 
 Topics:
 
-* 
+* [Computer overview]
+* [Building it]: how to build and upload the debugger and the firmware
+* [Programming guide]
+* [I/O reference]
+* [Debugger]
