@@ -5,7 +5,7 @@ Welcome to the fortuna-3 wiki!
 Topics:
 
 * [Computer overview](ComputerOverview)
-* [Building it]: how to build and upload the debugger and the firmware
-* [Programming guide]
-* [I/O reference]
-* [Debugger]
+* [Building it](Building): how to build and upload the debugger and the firmware
+* [Programming guide](Programming guide)
+* [I/O reference](I/O reference)
+* [Debugger]()
