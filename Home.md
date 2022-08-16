@@ -4,10 +4,10 @@ Welcome to the fortuna-3 wiki!
 
 Topics:
 
-* [Computer overview](ComputerOverview)
+* [Computer overview](Computer-Overview)
 * [Building it](Building): how to build and upload the debugger and the firmware
-* [Programming guide](ProgrammingGuide)
-* [I/O reference](IO_Reference)
+* [Programming guide](Programming-Guide)
+* [I/O reference](IO-Reference)
 * [Debugger]()
 
 ![Fortuna-3](https://raw.githubusercontent.com/andrenho/fortuna-3/master/fortuna-3.jpg)
