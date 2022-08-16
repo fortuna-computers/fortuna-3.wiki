@@ -1,3 +1,5 @@
+# Overview
+
 The computer contains:
 
  - A Z80 microprocessor running at 6 Mhz.
@@ -17,3 +19,11 @@ The computer contains:
    - Video output (text, 2d output with sprites, 3d support)
    - Audio output
    - Wi-Fi and TCP/IP stack, plus support for common protocols
+
+# User interface
+
+The back panel contains three buttons:
+
+- **RESET**: resets the computer
+- **MONITOR**: enters a mode that allows uploading programs, reading/writing to RAM and SDCard, and interacting with the RTC and LCD
+- **USR**: custom, causes a Z80 interrupt
