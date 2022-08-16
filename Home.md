@@ -9,3 +9,5 @@ Topics:
 * [Programming guide](ProgrammingGuide)
 * [I/O reference](IO_Reference)
 * [Debugger]()
+
+![Fortuna-3](fortuna-3.jpg)
