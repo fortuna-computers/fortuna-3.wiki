@@ -8,7 +8,7 @@ Topics:
 * [Building it](Building): how to build and upload the debugger and the firmware
 * [Programming guide](Programming-Guide)
 * [I/O reference](IO-Reference)
-* [Monitor protocol](Monitor-protocol)
+* [Remote control protocol](Remote-Control-Protocol)
 * [Schematics](Schematics)
 * [Debugger]()
 
