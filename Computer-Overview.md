@@ -20,7 +20,7 @@ The computer contains:
    - Audio output
    - Wi-Fi and TCP/IP stack, plus support for common protocols
 
-# User interface
+# Panel
 
 The back panel contains three buttons:
 
