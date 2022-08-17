@@ -14,4 +14,21 @@ Once in remote control mode, the following commands can be sent to the serial po
 
 | Command | Parameters | Response | Description |
 |---------|------------|----------|-------------|
+| `0x01`  | Memory location + file size + file contents | Ok/Error | Uploads a file directly to RAM |
 | `0xFF`  | None       | None     | Exit remote control mode and resets Fortuna-3 |
+
+The following data objects are sent as parameters or response:
+
+| Data object | Size | Description |
+|-------------|------|-------------|
+| Memory location | 3 | Memory bank (1 byte) + memory location within bank (2 bytes) |
+| File size       | 4 | File size, in bytes |
+| File contents   | ? | File contents, can vary in size |
+| Ok/Error        | 1 | 0 = ok, for other values see table below |
+
+The following errors can be reported:
+
+| Code | Error |
+|------|-------|
+| `0`  | No error, operation successful |
+| `1`  | Generic error |
