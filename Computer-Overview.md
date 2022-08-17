@@ -24,6 +24,6 @@ The computer contains:
 
 The back panel contains three buttons:
 
-- **RESET**: resets the computer
-- **MONITOR**: enters a mode that allows uploading programs, reading/writing to RAM and SDCard, and interacting with the RTC and LCD
-- **USR**: custom, causes a Z80 interrupt
+- **RESET**: resets the computer.
+- **MONITOR**: enters the monitors, that allows reading/writing to RAM and SDCard, and interacting with the RTC and LCD.
+- **USR**: custom user button, causes a Z80 interrupt. Each application can use it for its own pourpose.
