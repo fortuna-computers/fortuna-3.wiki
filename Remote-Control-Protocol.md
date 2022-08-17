@@ -5,7 +5,7 @@ Remote control can be used to control Fortuna-3 from a serial port. It is mostly
 Remote control can be activated at any moment by sending the following sequence of bytes to the UART:
 
 ```
-FE F0 34 4A
+FE F0
 ```
 
 ## Protocol
