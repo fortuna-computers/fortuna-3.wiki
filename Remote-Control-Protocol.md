@@ -16,7 +16,7 @@ Once in remote control mode, the following commands can be sent to the serial po
 |---------|------------|----------|-------------|
 | `0x01`  | Memory location + file size + file contents | Ok/Error | Uploads a file directly to RAM |
 | `0x02`  | None       | Ok/Error | Formats the SD Card |
-| `0x03`  | File name + file size + file contents | Create a file in the SD Card |
+| `0x03`  | File name + file size + file contents | Ok/Error | Create a file in the SD Card |
 | `0xFF`  | None       | None     | Exit remote control mode and resets Fortuna-3 |
 
 The following data objects are sent as parameters or response:
