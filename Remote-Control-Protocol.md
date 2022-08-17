@@ -37,3 +37,4 @@ The following errors can be reported:
 | `1`  | Generic error |
 | `2`  | File too large |
 | `3`  | SD Card access error |
+| `4`  | Invalid command |
