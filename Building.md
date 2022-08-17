@@ -14,6 +14,12 @@ make
 make upload
 ```
 
+4. (optional) To open a serial communication between Fortuna-3 and the Raspberry Pi:
+
+```
+make talk
+```
+
 ## Emulator / Debugger
 
 To build the emulator / debugger (make sure you have emcc, npm and a JDK-v17 installed):
