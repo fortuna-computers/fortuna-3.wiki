@@ -9,6 +9,7 @@ Topics:
 * [Programming guide](Programming-Guide)
 * [I/O reference](IO-Reference)
 * [Monitor protocol](Monitor-protocol)
+* [Schematics](Schematics)
 * [Debugger]()
 
 ![Fortuna-3](https://raw.githubusercontent.com/andrenho/fortuna-3/master/fortuna-3.jpg)
