@@ -14,6 +14,7 @@ The computer contains:
    - Floating point and advanced integer operations, other math functions
    - String utilities, formatting
    - Access to EEPROM memory
+   - Timers
    - A monitor program for managing memory and interfaces
  - A Raspberry PI W Zero that provides:
    - Video output (text, 2d output with sprites, 3d support)
