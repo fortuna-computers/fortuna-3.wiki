@@ -25,6 +25,13 @@ make talk
 To build the emulator / debugger (make sure you have emcc, npm and a JDK-v17 installed):
 
 ```
-cd debugger
-./build.sh
+make build-jar
 ```
+
+This will build a JAR file that contains both the backend and the frontend. The debugger can be run with:
+
+```
+java -DprojectPath=PATH_TO_PROJECT_FILE -jar fortuna-3-*.jar
+```
+
+The frontend will then be accessible at http://localhost:8025.
