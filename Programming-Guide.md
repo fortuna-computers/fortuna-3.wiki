@@ -23,7 +23,7 @@ To be able to run the debugger, a project file must be defined. The project file
 ```json
 {
   "sdcard": {
-    "sizeInMB": 16
+    "sizeInMB": 16   /* comment */
   },
   "projects": {
     "bios": {
