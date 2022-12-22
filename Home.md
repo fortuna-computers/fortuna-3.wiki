@@ -6,7 +6,7 @@ Topics:
 
 * [Computer overview](Computer-Overview)
 * [Building it](Building): how to build and upload the debugger and the firmware
-* [Programming guide](Programming-Guide)
+* [Programming guide](Programming-Guide) (TODO)
 * [I/O reference](https://docs.google.com/spreadsheets/d/1y4MHCu89Fbhpv18A4Xgcp7zTiwYp1vzCEpC4Fz_BkXo/edit?usp=sharing)
 * [Remote control protocol](Remote-Control-Protocol)
 * [Schematics](Schematics)
