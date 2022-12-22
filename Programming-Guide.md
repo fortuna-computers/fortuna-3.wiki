@@ -1,0 +1,12 @@
+# Setup
+
+The best way to write code for Fortuna-3 is using the debugger. Once the debugger is [built](https://github.com/andrenho/fortuna-3/wiki/Building), it can be started with:
+
+```sh
+java -DprojectPath=PATH_TO_PROJECT_FILE -jar fortuna-3-*.jar
+```
+
+Any changes made in the project will reflect immediately in the debugger.
+
+In order to connect the debugger to Fortuna-3 and upload the code, the [Fortuna connector](https://github.com/fortuna-computers/fortuna-connector) must be used. The connections are done as follows:
+
