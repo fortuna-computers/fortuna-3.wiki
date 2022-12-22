@@ -40,5 +40,5 @@ The fields are:
 * **`sdcard.sizeInMB**: size of the emulated SDCard. Has no effect on project upload.
 * **`biosSource`**: (optional) The source file for the BIOS. The BIOS is loaded in memory position `0x0` at computer startup.
 * **`projects`**: a list of subprojects that will be compiled. The binaries of these projects are added to the SDCard.
-  * **`.source`: the Z80 source file that will generate the project.
-  * **`.address`: where in the memory the binary will be once loaded. This is used only by the debugger and doesn't affect the project.
+  * **`.source`**: the Z80 source file that will generate the project.
+  * **`.address`**: where in the memory the binary will be once loaded. This is used only by the debugger and doesn't affect the project.
