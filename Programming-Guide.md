@@ -29,7 +29,7 @@ To be able to run the debugger, a project file must be defined. The project file
   "projects": {
     "hello.bin": {
       "source": "hello.z80",
-      "address": 0x1000,
+      "address": 0x1000
     }
   }
 }
