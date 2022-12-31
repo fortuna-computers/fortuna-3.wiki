@@ -10,6 +10,6 @@ Topics:
 * [I/O reference](https://docs.google.com/spreadsheets/d/1y4MHCu89Fbhpv18A4Xgcp7zTiwYp1vzCEpC4Fz_BkXo/edit?usp=sharing)
 * [Remote control protocol](Remote-Control-Protocol)
 * [Schematics](Schematics)
-* [Lessions learned](Lessions learned)
+* [Lessions learned](Lessions-Learned)
 
 ![Fortuna-3](https://raw.githubusercontent.com/andrenho/fortuna-3/master/fortuna-3.jpg)
