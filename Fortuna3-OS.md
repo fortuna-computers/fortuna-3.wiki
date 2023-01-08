@@ -16,7 +16,6 @@ The SHELL contains:
 * a REPL
 * the REPL interpreter
 * common disk commands, such as `ls` and `cd`
-* error messages for disk operations
 * capacity to launch applications
 
 The applications themselves can take full control of the computer.
