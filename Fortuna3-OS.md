@@ -11,10 +11,9 @@ The OS contains:
 * initialization code (setup interrupts, etc)
 * code for launching the SHELL
 * code for loading an application, and for relaunching the SHELL after the application is finished
-
-The OS is organized as this:
-* `0xFB00`: interrupt table and system variables
-* `0xFC00`: OS code
+* The OS is organized as this:
+  * `0xFB00`: interrupt table and system variables
+  * `0xFC00`: OS code
 
 The SHELL contains:
 * a REPL
