@@ -20,6 +20,16 @@ make upload
 make talk
 ```
 
+## Setup Raspberry Pi
+
+1. Install [Pi OS](https://www.raspberrypi.com/software/) on the SDCard
+2. `sudo raspi-config`
+  1. To login remotely, configure wi-fi and activate SSH
+  2. Enable UART (serial), but disable login via serial
+  3. Enable I²C
+3. Follow instructions on this page to install SDL for the framebuffer: https://stackoverflow.com/questions/57672568/sdl2-on-raspberry-pi-without-x
+4. Download and compile `fortuna-pi` module.
+
 ## Emulator / Debugger
 
 To build the emulator / debugger (make sure you have emcc, npm and a JDK-v17 installed):
